@@ -1,0 +1,19 @@
+{
+  "name": "semi-board",
+  "version": "1.0.0",
+  "description": "Semi Board - 現代極簡深色科技風即時留言牆（Cloud Run + Firestore + QR Code）",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@google-cloud/firestore": "^9.4.1",
+    "express": "^5.3.0",
+    "qrcode": "^1.5.4"
+  }
+}
